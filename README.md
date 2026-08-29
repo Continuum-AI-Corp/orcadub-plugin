@@ -8,7 +8,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[Website](https://orcadub.orcarouter.ai) · [CLI / server repo](https://github.com/Continuum-AI-Corp/orcadub-mcp-server) · [Get an API key](https://www.orcarouter.ai/console)
+[Website](https://orcadub.orcarouter.ai) · [CLI / server repo](https://github.com/Continuum-AI-Corp/orcadub-mcp-server) · [Get an API key](https://www.orcarouter.ai/console) · [OrcaDub on X](https://x.com/OrcaDub)
 
 </div>
 
